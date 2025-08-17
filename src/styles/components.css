@@ -1,0 +1,28 @@
+/* Component styles */
+.card {
+  @apply bg-white shadow-md rounded-lg p-6;
+}
+
+.navbar {
+  @apply bg-white shadow-lg;
+}
+
+.nav-item {
+  @apply text-gray-700 hover:text-blue-500;
+}
+
+.footer {
+  @apply bg-gray-800 text-white py-4;
+}
+
+.table {
+  @apply w-full text-left;
+}
+
+.table th, .table td {
+  @apply px-4 py-2 border-b border-gray-200;
+}
+
+.modal {
+  @apply fixed top-0 left-0 w-full h-full bg-gray-900 bg-opacity-50 flex items-center justify-center;
+}

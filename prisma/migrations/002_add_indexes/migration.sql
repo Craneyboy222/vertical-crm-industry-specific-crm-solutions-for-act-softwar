@@ -1,0 +1,12 @@
+CREATE INDEX idx_users_email ON Users(email);
+CREATE INDEX idx_contacts_user_id ON Contacts(user_id);
+CREATE INDEX idx_leads_user_id ON Leads(user_id);
+CREATE INDEX idx_leads_contact_id ON Leads(contact_id);
+CREATE INDEX idx_deals_user_id ON Deals(user_id);
+CREATE INDEX idx_deals_lead_id ON Deals(lead_id);
+CREATE INDEX idx_tasks_user_id ON Tasks(user_id);
+CREATE INDEX idx_documents_user_id ON Documents(user_id);
+CREATE INDEX idx_documents_deal_id ON Documents(deal_id);
+CREATE INDEX idx_reports_user_id ON Reports(user_id);
+CREATE INDEX idx_notifications_user_id ON Notifications(user_id);
+CREATE INDEX idx_settings_user_id ON Settings(user_id);

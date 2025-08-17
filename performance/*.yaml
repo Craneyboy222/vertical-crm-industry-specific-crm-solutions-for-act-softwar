@@ -1,0 +1,30 @@
+/* Performance configuration */
+# CDN Configuration
+cdn:
+  provider: 'aws-cloudfront'
+  distributionId: 'YOUR_DISTRIBUTION_ID'
+
+# Load Balancer and Auto-Scaling
+load_balancer:
+  type: 'application'
+  instances: 't3.medium'
+auto_scaling:
+  min_instances: 2
+  max_instances: 10
+
+# Performance Monitoring
+monitoring:
+  prometheus:
+    scrape_configs:
+      - job_name: 'node'
+        static_configs:
+          - targets: ['localhost:9090']
+  grafana:
+    dashboards:
+      - name: 'Performance Metrics'
+        file: 'dashboards/performance.json'
+
+# Performance Testing
+performance_testing:
+  tool: 'k6'
+  script: 'scripts/load-test.js'

@@ -1,0 +1,25 @@
+/* Theme styles */
+:root {
+  --color-primary: #1D4ED8;
+  --color-secondary: #64748B;
+  --color-accent: #10B981;
+  --color-background: #F3F4F6;
+  --color-text: #111827;
+}
+
+.dark-theme {
+  --color-background: #1F2937;
+  --color-text: #F9FAFB;
+}
+
+body.theme-dark {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.btn-primary {
+  @apply bg-primary text-white;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-black;
+}

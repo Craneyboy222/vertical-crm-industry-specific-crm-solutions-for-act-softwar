@@ -1,0 +1,5 @@
+{
+  "subscriptionModel": "tiered",
+  "premiumFeatures": ["advancedAnalytics", "additionalStorage", "prioritySupport"],
+  "integrationFees": true
+}

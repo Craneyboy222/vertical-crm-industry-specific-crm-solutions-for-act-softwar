@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+.DS_Store
+dist
+coverage
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
